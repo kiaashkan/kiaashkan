@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://kiaa.loc.cc/"><img src="https://img.shields.io/badge/Website-kiaa.loc.cc-24292f?style=for-the-badge" alt="Website"/></a>
-  <a href="mailto:Info@kiaashkan.kdns.fr"><img src="https://img.shields.io/badge/Email-Info@kiaashkan.kdns.fr-24292f?style=for-the-badge" alt="Email"/></a>
+  <a href="mailto:info@kiaa.loc.cc"><img src="https://img.shields.io/badge/Email-info@kiaa.loc.cc-24292f?style=for-the-badge" alt="Email"/></a>
   <a href="https://twitter.com/kiaashkan1"><img src="https://img.shields.io/badge/X-@kiaashkan1-24292f?style=for-the-badge" alt="X / Twitter"/></a>
 </p>
 
