@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://kiaa.loc.cc/"><img src="https://img.shields.io/badge/Website-kiaa.loc.cc-24292f?style=for-the-badge" alt="Website"/></a>
-  <a href="mailto:info@kiaa.loc.cc"><img src="https://img.shields.io/badge/Email-info@kiaa.loc.cc-24292f?style=for-the-badge" alt="Email"/></a>
+  <a href="https://kia.loc.cc/"><img src="https://img.shields.io/badge/Website-kia.loc.cc-24292f?style=for-the-badge" alt="Website"/></a>
+  <a href="mailto:info@kia.loc.cc"><img src="https://img.shields.io/badge/Email-info@kia.loc.cc-24292f?style=for-the-badge" alt="Email"/></a>
   <a href="https://twitter.com/kiaashkan1"><img src="https://img.shields.io/badge/X-@kiaashkan1-24292f?style=for-the-badge" alt="X / Twitter"/></a>
 </p>
 
@@ -51,7 +51,7 @@
     <td width="50%" valign="top">
       <h3><img src="assets/lectureflow.svg" width="26" align="absmiddle" alt=""/> <a href="https://github.com/kiaashkan/LectureFlow">LectureFlow</a></h3>
       <p>Free <b>AI lecture transcription</b> — voice to text, nothing else. Even long, noisy recordings become a complete transcript.</p>
-      <p>🔗 <a href="https://lflow.kiaa.loc.cc/"><b>Live site</b></a> · <a href="https://github.com/kiaashkan/LectureFlow">Source</a></p>
+      <p>🔗 <a href="https://lflow.kia.loc.cc/"><b>Live site</b></a> · <a href="https://github.com/kiaashkan/LectureFlow">Source</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="assets/merkoo.svg" width="26" align="absmiddle" alt=""/> <a href="https://github.com/kiaashkan/Merkoo">Merkoo</a></h3>
