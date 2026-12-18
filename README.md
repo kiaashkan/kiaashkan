@@ -60,7 +60,12 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3><img src="assets/bootra.png" width="26" align="absmiddle" alt=""/> <a href="https://github.com/kiaashkan/Bootra">Bootra</a></h3>
+      <p><b>Multi-boot USB creator for Windows ISOs</b> — prepare the drive once, copy ISO files onto it, boot and install. UEFI + Legacy, open source.</p>
+      <p>🔗 <a href="https://github.com/kiaashkan/Bootra/releases"><b>Download</b></a> · <a href="https://github.com/kiaashkan/Bootra">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><img src="assets/lectureflow-app.svg" width="26" align="absmiddle" alt=""/> <a href="https://github.com/kiaashkan/LectureFlow-app">LectureFlow App</a></h3>
       <p>The <b>Android app for LectureFlow</b> — a Trusted Web Activity (TWA) around the web app. One codebase, instant updates.</p>
       <p>🔗 <a href="https://github.com/kiaashkan/LectureFlow-app"><b>Source</b></a></p>
