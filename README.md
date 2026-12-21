@@ -6,7 +6,7 @@
 
 <p align="center">
   I design and direct practical tools that solve real, everyday problems.<br/>
-  The projects below are mine — designed and directed by me, with the code written with the help of Muse AI.
+  The projects below are mine — designed and directed by me, with the code written with the help of Muse AI assistant.
 </p>
 
 <p align="center">
