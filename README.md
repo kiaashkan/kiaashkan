@@ -1,13 +1,15 @@
-<h1 align="center">KiA Ashkan</h1>
+<h1 align="center">KiA Ashkan · کیا اشکان</h1>
 
 <p align="center">
   <b>IT Engineer &amp; Help Desk Specialist</b> · Programming: <b>C#</b>
 </p>
 
 <p align="center">
-  I design and direct practical tools that solve real, everyday problems on Windows and Android.<br/>
-  The projects below are mine — designed and directed by me, with the code written with the help of Muse AI assistant.
+  I design and direct practical tools that solve real everyday problems.<br/>
+  The projects below are mine — designed and directed by me, with the code written with the help of Muse AI.
 </p>
+
+<p align="center">Free tools for students and everyday users — LectureFlow, Bootra, EditNote, iCycle, Merkoo.<br/>ابزارهای رایگان برای دانشجوها و کاربران روزمره — LectureFlow، Bootra، EditNote، iCycle و Merkoo.</p>
 
 <p align="center">
   <a href="https://kia.loc.cc/"><img src="https://img.shields.io/badge/Website-kia.loc.cc-24292f?style=for-the-badge" alt="Website"/></a>
@@ -31,41 +33,15 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3><img src="assets/editnote.svg" width="26" align="absmiddle" alt=""/> <a href="https://github.com/kiaashkan/EditNote">EditNote</a></h3>
-      <p>Ad-free, fully offline <b>Android text editor</b> — no ads, no account, no internet.</p>
-      <p>🔗 <a href="https://github.com/kiaashkan/EditNote/releases"><b>Download</b></a> · <a href="https://github.com/kiaashkan/EditNote">Source</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="assets/icycle.svg" width="26" align="absmiddle" alt=""/> <a href="https://t.me/InformCyclebot">iCycle</a></h3>
-      <p><b>Telegram Mini App for period &amp; cycle tracking</b> — predictions and daily logging.</p>
-      <p>🔗 <a href="https://t.me/InformCyclebot"><b>Open in Telegram</b></a></p>
-    </td>
+    <td width="50%" valign="top" align="center"><a href="https://github.com/kiaashkan/Bootra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bootra-dark.svg"/><img src="assets/card-bootra.svg" width="100%" alt="Bootra — multi-boot USB creator for Windows ISOs, UEFI and Legacy"/></picture></a></td>
+    <td width="50%" valign="top" align="center"><a href="https://github.com/kiaashkan/EditNote"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-editnote-dark.svg"/><img src="assets/card-editnote.svg" width="100%" alt="EditNote — ad-free, fully offline Android text editor"/></picture></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><img src="assets/lectureflow.svg" width="26" align="absmiddle" alt=""/> <a href="https://github.com/kiaashkan/LectureFlow">LectureFlow</a></h3>
-      <p>Free <b>AI lecture transcription</b> — voice to text, nothing else, no sign-up.</p>
-      <p>🔗 <a href="https://lflow.kia.loc.cc/"><b>Live site</b></a> · <a href="https://github.com/kiaashkan/LectureFlow">Source</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="assets/merkoo.svg" width="26" align="absmiddle" alt=""/> <a href="https://github.com/kiaashkan/Merkoo">Merkoo</a></h3>
-      <p><b>Telegram bot + Mini App</b> for shared shopping lists and tasks, with a price bank.</p>
-      <p>🔗 <a href="https://t.me/MerkooBot"><b>Open in Telegram</b></a> · <a href="https://github.com/kiaashkan/Merkoo">Source</a></p>
-    </td>
+    <td width="50%" valign="top" align="center"><a href="https://t.me/InformCyclebot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-icycle-dark.svg"/><img src="assets/card-icycle.svg" width="100%" alt="iCycle — Telegram Mini App for period and cycle tracking"/></picture></a></td>
+    <td width="50%" valign="top" align="center"><a href="https://lflow.kia.loc.cc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lectureflow-dark.svg"/><img src="assets/card-lectureflow.svg" width="100%" alt="LectureFlow — free AI lecture transcription, no sign-up"/></picture></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><img src="assets/bootra.png" width="26" align="absmiddle" alt=""/> <a href="https://github.com/kiaashkan/Bootra">Bootra</a></h3>
-      <p><b>Multi-boot USB creator for Windows ISOs</b> — UEFI + Legacy, open source.</p>
-      <p>🔗 <a href="https://github.com/kiaashkan/Bootra/releases"><b>Download</b></a> · <a href="https://github.com/kiaashkan/Bootra">Source</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="assets/lectureflow-app.svg" width="26" align="absmiddle" alt=""/> <a href="https://github.com/kiaashkan/LectureFlow-app">LectureFlow App</a></h3>
-      <p>The <b>Android app for LectureFlow</b> — a Trusted Web Activity (TWA) around the web app.</p>
-      <p>🔗 <a href="https://github.com/kiaashkan/LectureFlow-app"><b>Source</b></a></p>
-    </td>
+    <td width="50%" valign="top" align="center"><a href="https://t.me/MerkooBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-merkoo-dark.svg"/><img src="assets/card-merkoo.svg" width="100%" alt="Merkoo — Telegram bot and Mini App for shared shopping lists and tasks"/></picture></a></td>
+    <td width="50%" valign="top" align="center"><a href="https://github.com/kiaashkan/LectureFlow-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lectureflow-app-dark.svg"/><img src="assets/card-lectureflow-app.svg" width="100%" alt="LectureFlow App — the Android app for LectureFlow"/></picture></a></td>
   </tr>
 </table>
-
-
