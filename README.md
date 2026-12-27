@@ -29,17 +29,9 @@
 
 ## Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top" align="center"><a href="https://github.com/kiaashkan/Bootra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bootra-dark.svg"/><img src="assets/card-bootra.svg" width="100%" alt="Bootra — multi-boot USB creator for Windows ISOs, UEFI and Legacy"/></picture></a></td>
-    <td width="50%" valign="top" align="center"><a href="https://github.com/kiaashkan/EditNote"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-editnote-dark.svg"/><img src="assets/card-editnote.svg" width="100%" alt="EditNote — ad-free, fully offline Android text editor"/></picture></a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center"><a href="https://t.me/InformCyclebot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-icycle-dark.svg"/><img src="assets/card-icycle.svg" width="100%" alt="iCycle — Telegram Mini App for period and cycle tracking"/></picture></a></td>
-    <td width="50%" valign="top" align="center"><a href="https://lflow.kia.loc.cc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lectureflow-dark.svg"/><img src="assets/card-lectureflow.svg" width="100%" alt="LectureFlow — free AI lecture transcription, no sign-up"/></picture></a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center"><a href="https://t.me/MerkooBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-merkoo-dark.svg"/><img src="assets/card-merkoo.svg" width="100%" alt="Merkoo — Telegram bot and Mini App for shared shopping lists and tasks"/></picture></a></td>
-    <td width="50%" valign="top" align="center"><a href="https://github.com/kiaashkan/LectureFlow-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lectureflow-app-dark.svg"/><img src="assets/card-lectureflow-app.svg" width="100%" alt="LectureFlow App — the Android app for LectureFlow"/></picture></a></td>
-  </tr>
-</table>
+
+<p align="center"><a href="https://github.com/kiaashkan/Bootra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bootra-dark.svg"/><img src="assets/card-bootra.svg" width="49%" alt="Bootra — multi-boot USB creator for Windows ISOs, UEFI and Legacy"/></picture></a> <a href="https://github.com/kiaashkan/EditNote"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-editnote-dark.svg"/><img src="assets/card-editnote.svg" width="49%" alt="EditNote — ad-free, fully offline Android text editor"/></picture></a></p>
+
+<p align="center"><a href="https://t.me/InformCyclebot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-icycle-dark.svg"/><img src="assets/card-icycle.svg" width="49%" alt="iCycle — Telegram Mini App for period and cycle tracking"/></picture></a> <a href="https://lflow.kia.loc.cc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lectureflow-dark.svg"/><img src="assets/card-lectureflow.svg" width="49%" alt="LectureFlow — free AI lecture transcription, no sign-up"/></picture></a></p>
+
+<p align="center"><a href="https://t.me/MerkooBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-merkoo-dark.svg"/><img src="assets/card-merkoo.svg" width="49%" alt="Merkoo — Telegram bot and Mini App for shared shopping lists and tasks"/></picture></a> <a href="https://github.com/kiaashkan/LectureFlow-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lectureflow-app-dark.svg"/><img src="assets/card-lectureflow-app.svg" width="49%" alt="LectureFlow App — the Android app for LectureFlow"/></picture></a></p>
