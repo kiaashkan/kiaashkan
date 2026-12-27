@@ -1,4 +1,4 @@
-<h1 align="center">KiA Ashkan · کیا اشکان</h1>
+<h1 align="center">KiA Ashkan</h1>
 
 <p align="center">
   <b>IT Engineer &amp; Help Desk Specialist</b> · Programming: <b>C#</b>
@@ -8,8 +8,6 @@
   I design and direct practical tools that solve real everyday problems.<br/>
   The projects below are mine — designed and directed by me, with the code written with the help of Muse AI.
 </p>
-
-<p align="center">Free tools for students and everyday users — LectureFlow, Bootra, EditNote, iCycle, Merkoo.<br/>ابزارهای رایگان برای دانشجوها و کاربران روزمره — LectureFlow، Bootra، EditNote، iCycle و Merkoo.</p>
 
 <p align="center">
   <a href="https://kia.loc.cc/"><img src="https://img.shields.io/badge/Website-kia.loc.cc-24292f?style=for-the-badge" alt="Website"/></a>
@@ -29,7 +27,7 @@
 
 ---
 
-##  Projects
+## Projects
 
 <table width="100%">
   <tr>
